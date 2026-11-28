@@ -21,7 +21,7 @@ private data, or your customers' details.
 
 | For | Where |
 | --- | --- |
-| Help, licences and anything private | support@tivlolabweb.tech |
+| Help, licences and anything private | inquiry@tivlolab.com |
 | A suspected security problem | inquiry@tivlolab.com (never a public issue; see [SECURITY.md](SECURITY.md)) |
 
 We answer Monday to Friday, 9:00–18:00 India Standard Time, with a first

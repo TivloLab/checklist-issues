@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         The [user guide](https://tivlolab.com/checklist/guide.html) may already answer it.
-        For anything private (licence, billing, your site's data), email support@tivlolabweb.tech instead.
+        For anything private (licence, billing, your site's data), email inquiry@tivlolab.com instead.
   - type: textarea
     id: question
     attributes:

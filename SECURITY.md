@@ -2,7 +2,7 @@
 
 Please do not report security problems in a public issue.
 
-Email **inquiry@tivlolab.com** with what you found and how to reproduce it.
+Email **inquiry@tivlolab.com**, with "Security" in the subject, saying what you found and how to reproduce it.
 We reply within two working days and fix security problems within
 Atlassian's deadlines: critical in 10 days, high in 4 weeks, medium in 12
 weeks, low in 25 weeks.
