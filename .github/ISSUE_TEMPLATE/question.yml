@@ -1,0 +1,16 @@
+name: Ask a question
+description: A question about using Checklist by TivloLab.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [user guide](https://tivlolab.com/checklist/guide.html) may already answer it.
+        For anything private (licence, billing, your site's data), email support@tivlolabweb.tech instead.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

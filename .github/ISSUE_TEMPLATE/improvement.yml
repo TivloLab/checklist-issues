@@ -1,0 +1,23 @@
+name: Suggest an improvement
+description: An idea, or something you would like Checklist by TivloLab to do.
+title: "[Idea] "
+labels: ["improvement"]
+body:
+  - type: markdown
+    attributes:
+      value: Search the open issues first; if your idea is already there, add a 👍 to it.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would it help you do?
+      description: The problem or the work it would make easier, more than the exact solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How might it work?
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you manage today?

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://tivlolab.com/checklist/security.html
+    about: Do not open a public issue. Email inquiry@tivlolab.com instead.
+  - name: Private help, licence or billing
+    url: https://tivlolab.com/checklist/support.html
+    about: Email support@tivlolabweb.tech for anything you would rather not post in public.
+  - name: User guide
+    url: https://tivlolab.com/checklist/guide.html
+    about: How every part of the app works.
