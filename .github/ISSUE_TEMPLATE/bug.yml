@@ -1,7 +1,7 @@
 name: Report a bug
 description: Something in Checklist by TivloLab does not work as it should.
 title: "[Bug] "
-labels: ["bug", "needs triage"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:

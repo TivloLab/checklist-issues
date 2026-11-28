@@ -1,7 +1,7 @@
 name: Suggest an improvement
 description: An idea, or something you would like Checklist by TivloLab to do.
 title: "[Idea] "
-labels: ["improvement"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
